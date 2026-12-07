@@ -1,0 +1,16 @@
+# Build and IDE artifacts
+**/bin/
+**/obj/
+publish/
+.vs/
+TestResults/
+*.user
+*.suo
+
+# Runtime user config and backups
+config.json
+config.json.corrupt.*.bak
+
+# Secrets: GitHub token and askpass helper. Never commit, public or private repo.
+.env
+.secrets/
