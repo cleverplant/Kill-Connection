@@ -29,6 +29,8 @@ Standard Split Tunneling and Kill Switch features built into VPN clients operate
 For it to work correctly, your VPN client (FlClash, Mihomo, v2rayN, AmneziaVPN, WireGuard, OpenVPN, etc.) **must have TUN mode enabled** (a virtual network adapter, e.g. `Meta Tunnel`, `Wintun`, `utun`).
 > *If the client only uses **System Proxy** mode without a virtual adapter, protected applications will be completely blocked by the WFP rules.*
 
+<img src="image/Screenshot_6.png" alt="Enabling TUN mode in the VPN client dashboard" width="420">
+
 ---
 
 ## Comparison with alternatives
@@ -266,5 +268,5 @@ Kill-Connection/
 ## Documentation
 
 - [Русская версия README (`docs/README_RU.md`)](docs/README_RU.md)
-- [Architecture & Design Overview (`docs/PROJECT_OVERVIEW.md`, Russian)](docs/PROJECT_OVERVIEW.md)
-- [User Guide (`docs/USER_GUIDE.md`, Russian)](docs/USER_GUIDE.md)
+- [Architecture & Design Overview (`docs/PROJECT_OVERVIEW.md`, Russian)](docs/PROJECT_OVERVIEW.md) · [English version](docs/PROJECT_OVERVIEW_ENG.md)
+- [User Guide (`docs/USER_GUIDE.md`, Russian)](docs/USER_GUIDE.md) · [English version](docs/USER_GUIDE_ENG.md)
